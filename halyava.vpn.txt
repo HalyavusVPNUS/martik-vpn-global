@@ -1,7 +1,11 @@
 #profile-title: 🌐 Martik VPN • Global
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=1924991999
-#announce: 👤 Автор: @matrosan\n\n⚠️ Если VPN не работает:\n🔄 Нажмите на обновление, затем ⏱️ и выберите конфиг с наименьшим пингом.\n\n📢 Канал: @halyava_vpnz\n🤝 Спонсор: @vpn_nocturne
+#announce: 👤 Автор: @matrosan
+⚠️ Если VPN не работает 
+🔄 Нажмите на обновление, затем ⏱️ и выберите конфиг с наименьшим пингом.
+📢 Канал: @halyava_vpnz
+🤝 Спонсор: @vpn_nocturne
 
 vless://f7dd004f-04f9-4191-86c9-2abb9915778d@185.246.112.58:443?encryption=none&security=reality&sni=185-246-112-58.sslip.io&fp=chrome&pbk=C5V3MuwDSXjvyLJ4kL_id--OfplqQOPKhZghCa7iVFw&sid=d5fa7c39229f16fb&type=tcp&flow=xtls-rprx-vision#🇳🇱 Nocturne%20VPN%20|%20@VpnNocturneBot
 vless://3c98e333-5eb3-4dff-8ae5-7d20cc50f867@185.246.112.58:443?encryption=none&security=reality&sni=185-246-112-58.sslip.io&fp=chrome&pbk=C5V3MuwDSXjvyLJ4kL_id--OfplqQOPKhZghCa7iVFw&sid=d5fa7c39229f16fb&type=tcp&flow=xtls-rprx-vision#🇵🇱 Nocturne%20VPN%20|%20@VpnNocturneBot
